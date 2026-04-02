@@ -1,0 +1,5 @@
+# encoding: utf-8
+# author: Tegredum
+
+# 忽略 build 目录
+build/
